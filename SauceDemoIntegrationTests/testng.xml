@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Sauce Demo Test Suite" parallel="tests" thread-count="5" verbose="1">
+
+    <test name="LoginTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="LoginTest">
+            </class>
+        </classes>
+    </test>
+
+    <test name="Filter Test">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="FilterTest">
+            </class>
+        </classes>
+    </test>
+
+    <test name="Checkout Test">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="CheckoutTest">
+            </class>
+        </classes>
+    </test>
+
+    <test name="ShoppingCart Test">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="ShoppingCartTest">
+            </class>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,8 @@
+{
+  "username": "standard_user",
+  "password": "secret_sauce",
+  "sortLowToHigh": "Price (low to high)",
+  "sortHighToLow": "Price (high to low)",
+  "sortAToZ": "Name (A to Z)",
+  "sortZToA": "Name (Z to A)"
+}

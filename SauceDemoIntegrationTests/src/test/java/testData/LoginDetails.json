@@ -1,0 +1,7 @@
+{
+  "validUsername": "standard_user,problem_user,performance_glitch_user,error_user,visual_user",
+  "invalidUserName": "locked_out_user",
+  "password": "secret_sauce",
+  "validationMessage": "Sorry, this user has been locked out",
+  "titlePage": "Products"
+}

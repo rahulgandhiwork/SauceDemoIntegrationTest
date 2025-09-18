@@ -1,0 +1,12 @@
+{
+    "username": "standard_user",
+    "password": "secret_sauce",
+  "checkoutInformationPage": {
+    "firstName": "Rahul",
+    "lastName": "Gandhi",
+    "postalCode": "2076"
+  },
+  "checkoutCompletePage": {
+    "titlePage": "Checkout: Complete!"
+  }
+}
